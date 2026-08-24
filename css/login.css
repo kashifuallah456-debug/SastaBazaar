@@ -81,3 +81,47 @@
     font-size: small;
     color: #db4444;
 }
+@media(max-width: 700px) {
+
+    body{
+         display: flex;
+         flex-direction: column;
+         text-align: center;
+        justify-content: center;
+    }
+    .contener{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        padding: 20PX; 
+    }
+    .contener > .img{
+        display: none;
+
+    }
+    .contener > .content{
+        width: 100%;
+        margin: 0;
+   
+}
+}
+@media (max-width: 500px) {
+
+    .contener > .img{
+        display: none;
+
+    }
+    .contener > .content{
+        width: 100%;
+    }
+    
+}
+
+
+
+
+
+
+
+
+
